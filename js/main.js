@@ -90,7 +90,7 @@
   // Contact form -> WhatsApp
   const form = document.getElementById("contactForm");
   const note = document.getElementById("formNote");
-  form.addEventListener("submit", (e) => {
+  if (form) form.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = true;
     form.querySelectorAll("[required]").forEach((f) => {
@@ -116,5 +116,6 @@
   });
 
   // Footer year
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 })();

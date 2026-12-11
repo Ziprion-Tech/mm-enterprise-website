@@ -10,6 +10,12 @@ Clients (filterable by category) · Process (Discover → Grow) · Contact.
 The enquiry form opens WhatsApp (+91 79806 54010) with the message pre-filled, so
 no server or email service is needed.
 
+## Service detail pages
+`services/seo.html`, `social-media-management.html`, `google-ads.html`, `meta-ads.html`,
+`google-business-profile.html`: overview, what's included, process, clients, FAQ and enquiry form.
+
+Photos are free Unsplash images loaded from images.unsplash.com.
+
 ## Files
 ```
 index.html
