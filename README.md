@@ -35,3 +35,10 @@ Then open http://localhost:8080 — or just double-click `index.html`.
 
 ## Deploy
 Upload the folder as-is to Vercel, Netlify or GitHub Pages.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
